@@ -7,11 +7,10 @@ other numeric information.
 
 ## Download
 
-**[Download Indian Number System](PASTE_EXISTING_DOWNLOAD_LINK_HERE)**
+**[Download Indian Number System NVDA Add-on v1.0.0](https://github.com/rameshpatil7721/indianNumberSystem-NVDA-Addon/releases/download/v1.0.0/indianNumberSystem-1.0.0.nvda-addon)**
 
-```{=html}
-<!-- Replace the placeholder above with the previously used Indian Number System download URL. -->
-```
+**[View GitHub Repository](https://github.com/rameshpatil7721/indianNumberSystem-NVDA-Addon)**
+
 ## Reading Modes
 
 The add-on provides four reading modes. You can select a mode from the
@@ -202,4 +201,8 @@ Suggestions and reports about issues are welcome. Please provide the
 NVDA version, the selected reading mode and an example of the text that
 was read incorrectly when reporting a problem.
 
-**Author:** Ramesh Patil <rameshpatil.rp019@gmail.com>
+**Author:** Ramesh Patil
+
+**Email:** [rameshpatil.rp019@gmail.com](mailto:rameshpatil.rp019@gmail.com)
+
+**GitHub Repository:** [Indian Number System – NVDA Add-on](https://github.com/rameshpatil7721/indianNumberSystem-NVDA-Addon)
